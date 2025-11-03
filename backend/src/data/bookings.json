@@ -1,0 +1,53 @@
+[
+  {
+    "id": "66af97db-1aef-460b-8919-b41100f56700",
+    "apartmentId": "2br-206-suite-1",
+    "apartmentName": "2BR 206 Suite-1",
+    "guestName": "weru",
+    "guestEmail": "werudennis19@gmail.com",
+    "guestPhone": "0794860469",
+    "numberOfBeds": 1,
+    "checkIn": "2025-10-11T00:00:00.000Z",
+    "checkOut": "2025-10-12T00:00:00.000Z",
+    "nights": 1,
+    "amount": 13216,
+    "paymentStatus": "pending",
+    "status": "pending",
+    "notes": "",
+    "createdAt": "2025-10-10T05:53:08.257Z"
+  },
+  {
+    "id": "21e04647-8de8-40d8-9942-a1d73b62624b",
+    "apartmentId": "2br-206-suite-1",
+    "apartmentName": "2BR 206 Suite-1",
+    "guestName": "weru",
+    "guestEmail": "werudennis19@gmail.com",
+    "guestPhone": "0794860469",
+    "numberOfBeds": 1,
+    "checkIn": "2025-10-11T00:00:00.000Z",
+    "checkOut": "2025-10-13T00:00:00.000Z",
+    "nights": 2,
+    "amount": 26432,
+    "paymentStatus": "pending",
+    "status": "pending",
+    "notes": "",
+    "createdAt": "2025-10-10T05:53:56.232Z"
+  },
+  {
+    "id": "98ddad59-a3ff-4893-8c8f-b5769dd1c0c2",
+    "apartmentId": "2br-206-suite-1",
+    "apartmentName": "2BR 206 Suite-1",
+    "guestName": "weru",
+    "guestEmail": "werudennis19@gmail.com",
+    "guestPhone": "0794860469",
+    "numberOfBeds": 1,
+    "checkIn": "2025-10-11T00:00:00.000Z",
+    "checkOut": "2025-10-15T00:00:00.000Z",
+    "nights": 4,
+    "amount": 52864,
+    "paymentStatus": "pending",
+    "status": "pending",
+    "notes": "hello",
+    "createdAt": "2025-10-10T14:53:16.212Z"
+  }
+]

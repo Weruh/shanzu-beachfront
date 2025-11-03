@@ -1,0 +1,542 @@
+[
+  {
+    "name": "2BR Standard 206",
+    "category": "2 Bedroom Residences",
+    "summary": "Spacious standard two-bedroom on level 206 with a full kitchen and ocean views.",
+    "price": 14500,
+    "sleeps": 6,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0014.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0014.jpg",
+      "imgs/IMG-20250930-WA0016.jpg",
+      "imgs/IMG-20250930-WA0020.jpg",
+      "imgs/IMG-20250930-WA0022.jpg"
+    ]
+  },
+  {
+    "name": "2BR 206 - 1Bedroom",
+    "category": "2 Bedroom Residences",
+    "summary": "Convertible one-bedroom retreat within Block 206, ideal for romantic escapes.",
+    "price": 12500,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0015.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0015.jpg",
+      "imgs/IMG-20250930-WA0016.jpg",
+      "imgs/IMG-20250930-WA0020.jpg",
+      "imgs/IMG-20250930-WA0022.jpg"
+    ]
+  },
+  {
+    "name": "2BR 206 Suite-1",
+    "category": "2 Bedroom Residences",
+    "summary": "Suite one at level 206 with private lounge seating and direct balcony access.",
+    "price": 11200,
+    "sleeps": 2,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0016.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0016.jpg",
+      "imgs/IMG-20250930-WA0020.jpg",
+      "imgs/IMG-20250930-WA0023.jpg",
+      "imgs/IMG-20250930-WA0024.jpg"
+    ]
+  },
+  {
+    "name": "2BR 206 Suite-2",
+    "category": "2 Bedroom Residences",
+    "summary": "Suite two on level 206 featuring expanded living quarters and twin bedding.",
+    "price": 11800,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0020.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0020.jpg",
+      "imgs/IMG-20250930-WA0021.jpg",
+      "imgs/IMG-20250930-WA0022.jpg",
+      "imgs/IMG-20250930-WA0023.jpg"
+    ]
+  },
+  {
+    "name": "2BR Standard 104",
+    "category": "2 Bedroom Residences",
+    "summary": "Family-friendly two-bedroom apartment on level 104 with garden views.",
+    "price": 14000,
+    "sleeps": 6,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0021.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0021.jpg",
+      "imgs/IMG-20250930-WA0022.jpg",
+      "imgs/IMG-20250930-WA0023.jpg",
+      "imgs/IMG-20250930-WA0024.jpg"
+    ]
+  },
+  {
+    "name": "2BR 104 - 1Bedroom",
+    "category": "2 Bedroom Residences",
+    "summary": "Bright one-bedroom variant on level 104 with separate lounge nook.",
+    "price": 12000,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0022.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0022.jpg",
+      "imgs/IMG-20250930-WA0023.jpg",
+      "imgs/IMG-20250930-WA0024.jpg",
+      "imgs/IMG-20250930-WA0025.jpg"
+    ]
+  },
+  {
+    "name": "2BR 104 Suite-1",
+    "category": "2 Bedroom Residences",
+    "summary": "Suite one in block 104 with intimate interiors and study alcove.",
+    "price": 11000,
+    "sleeps": 2,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0023.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0023.jpg",
+      "imgs/IMG-20250930-WA0024.jpg",
+      "imgs/IMG-20250930-WA0025.jpg",
+      "imgs/IMG-20250930-WA0026.jpg"
+    ]
+  },
+  {
+    "name": "2BR 104 Suite-2",
+    "category": "2 Bedroom Residences",
+    "summary": "Second suite on level 104 with dual-aspect balconies and kitchenette.",
+    "price": 11600,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0024.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0024.jpg",
+      "imgs/IMG-20250930-WA0025.jpg",
+      "imgs/IMG-20250930-WA0026.jpg",
+      "imgs/IMG-20250930-WA0027.jpg"
+    ]
+  },
+  {
+    "name": "2BR Deluxe 402",
+    "category": "2 Bedroom Residences",
+    "summary": "Deluxe two-bedroom on level 402 with expansive deck and whirlpool.",
+    "price": 16500,
+    "sleeps": 8,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0025.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0025.jpg",
+      "imgs/IMG-20250930-WA0026.jpg",
+      "imgs/IMG-20250930-WA0027.jpg",
+      "imgs/IMG-20250930-WA0028.jpg"
+    ]
+  },
+  {
+    "name": "2BR 402 - 1Bedroom",
+    "category": "2 Bedroom Residences",
+    "summary": "Sophisticated one-bedroom adaptation within the deluxe 402 stack.",
+    "price": 13500,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0026.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0026.jpg",
+      "imgs/IMG-20250930-WA0027.jpg",
+      "imgs/IMG-20250930-WA0028.jpg",
+      "imgs/IMG-20250930-WA0030.jpg"
+    ]
+  },
+  {
+    "name": "2BR 402 Suite-1",
+    "category": "2 Bedroom Residences",
+    "summary": "Suite one in block 402 featuring elevated ceilings and a sky terrace.",
+    "price": 12500,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0027.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0027.jpg",
+      "imgs/IMG-20250930-WA0028.jpg",
+      "imgs/IMG-20250930-WA0030.jpg",
+      "imgs/IMG-20250930-WA0031.jpg"
+    ]
+  },
+  {
+    "name": "2BR 402 Suite-2",
+    "category": "2 Bedroom Residences",
+    "summary": "Second suite at level 402 with lounge swing, perfect for long stays.",
+    "price": 12800,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0028.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0028.jpg",
+      "imgs/IMG-20250930-WA0030.jpg",
+      "imgs/IMG-20250930-WA0031.jpg",
+      "imgs/IMG-20250930-WA0032.jpg"
+    ]
+  },
+  {
+    "name": "2BR Penthouse - 505",
+    "category": "Penthouse Collection",
+    "summary": "Signature penthouse with wrap-around deck, jacuzzi, and uninterrupted sea views.",
+    "price": 24500,
+    "sleeps": 9,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0029.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0029.jpg",
+      "imgs/IMG-20250930-WA0031.jpg",
+      "imgs/IMG-20250930-WA0032.jpg",
+      "imgs/IMG-20250930-WA0033.jpg"
+    ]
+  },
+  {
+    "name": "2BR 505 - 1Bedroom",
+    "category": "Penthouse Collection",
+    "summary": "Private one-bedroom perched within the penthouse wing, offering elevated privacy.",
+    "price": 15500,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0030.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0030.jpg",
+      "imgs/IMG-20250930-WA0031.jpg",
+      "imgs/IMG-20250930-WA0032.jpg",
+      "imgs/IMG-20250930-WA0033.jpg"
+    ]
+  },
+  {
+    "name": "2BR 505 - Suite 1",
+    "category": "Penthouse Collection",
+    "summary": "Intimate penthouse suite with daybed and bespoke concierge service.",
+    "price": 14200,
+    "sleeps": 2,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0031.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0031.jpg",
+      "imgs/IMG-20250930-WA0032.jpg",
+      "imgs/IMG-20250930-WA0033.jpg",
+      "imgs/IMG-20250930-WA0034.jpg"
+    ]
+  },
+  {
+    "name": "2BR 505 - Suite 2",
+    "category": "Penthouse Collection",
+    "summary": "Second penthouse suite featuring alfresco dining terrace and ocean vistas.",
+    "price": 14600,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0032.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0032.jpg",
+      "imgs/IMG-20250930-WA0033.jpg",
+      "imgs/IMG-20250930-WA0034.jpg",
+      "imgs/IMG-20250930-WA0035.jpg"
+    ]
+  },
+  {
+    "name": "3BR Standard 102",
+    "category": "3 Bedroom Residences",
+    "summary": "Expansive three-bedroom standard home on level 102 for multi-generational stays.",
+    "price": 18800,
+    "sleeps": 10,
+    "bedrooms": 3,
+    "image": "imgs/IMG-20250930-WA0033.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0033.jpg",
+      "imgs/IMG-20250930-WA0034.jpg",
+      "imgs/IMG-20250930-WA0035.jpg",
+      "imgs/IMG-20250930-WA0036.jpg"
+    ]
+  },
+  {
+    "name": "3BR 102 - 2Bedroom",
+    "category": "3 Bedroom Residences",
+    "summary": "Convertible two-bedroom layout within the 102 block with media lounge.",
+    "price": 17500,
+    "sleeps": 8,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0034.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0034.jpg",
+      "imgs/IMG-20250930-WA0035.jpg",
+      "imgs/IMG-20250930-WA0036.jpg",
+      "imgs/IMG-20250930-WA0037.jpg"
+    ]
+  },
+  {
+    "name": "3BR 102 - Suite 1",
+    "category": "3 Bedroom Residences",
+    "summary": "Suite one on level 102 with executive desk and private balcony nook.",
+    "price": 16000,
+    "sleeps": 2,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0035.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0035.jpg",
+      "imgs/IMG-20250930-WA0036.jpg",
+      "imgs/IMG-20250930-WA0037.jpg",
+      "imgs/IMG-20250930-WA0038.jpg"
+    ]
+  },
+  {
+    "name": "3BR 102 - Suite 2",
+    "category": "3 Bedroom Residences",
+    "summary": "Second suite within the 102 series featuring twin rooms and lounge sofa.",
+    "price": 16200,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0036.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0036.jpg",
+      "imgs/IMG-20250930-WA0037.jpg",
+      "imgs/IMG-20250930-WA0038.jpg",
+      "imgs/IMG-20250930-WA0039.jpg"
+    ]
+  },
+  {
+    "name": "3BR 102 - Suite 3",
+    "category": "3 Bedroom Residences",
+    "summary": "Third suite of block 102 offering flexible bedding and kitchenette.",
+    "price": 16400,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0037.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0037.jpg",
+      "imgs/IMG-20250930-WA0038.jpg",
+      "imgs/IMG-20250930-WA0039.jpg",
+      "imgs/IMG-20250930-WA0040.jpg"
+    ]
+  },
+  {
+    "name": "3BR Standard 305",
+    "category": "3 Bedroom Residences",
+    "summary": "Level 305 standard residence with dual balconies and family dining area.",
+    "price": 19000,
+    "sleeps": 10,
+    "bedrooms": 3,
+    "image": "imgs/IMG-20250930-WA0038.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0038.jpg",
+      "imgs/IMG-20250930-WA0039.jpg",
+      "imgs/IMG-20250930-WA0040.jpg",
+      "imgs/IMG-20250930-WA0041.jpg"
+    ]
+  },
+  {
+    "name": "3BR 305 - 2Bedroom",
+    "category": "3 Bedroom Residences",
+    "summary": "Two-bedroom arrangement inside the 305 cluster with dedicated workspace.",
+    "price": 17800,
+    "sleeps": 9,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0039.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0039.jpg",
+      "imgs/IMG-20250930-WA0040.jpg",
+      "imgs/IMG-20250930-WA0041.jpg",
+      "imgs/IMG-20250930-WA0042.jpg"
+    ]
+  },
+  {
+    "name": "3BR 305 - Suite 1",
+    "category": "3 Bedroom Residences",
+    "summary": "Suite one in level 305 with lounge corner and textured feature wall.",
+    "price": 16500,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0040.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0040.jpg",
+      "imgs/IMG-20250930-WA0041.jpg",
+      "imgs/IMG-20250930-WA0042.jpg",
+      "imgs/IMG-20250930-WA0043.jpg"
+    ]
+  },
+  {
+    "name": "3BR 305 - Suite 2",
+    "category": "3 Bedroom Residences",
+    "summary": "Second suite on level 305 featuring family seating and media console.",
+    "price": 16700,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0041.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0041.jpg",
+      "imgs/IMG-20250930-WA0042.jpg",
+      "imgs/IMG-20250930-WA0043.jpg",
+      "imgs/IMG-20250930-WA0044.jpg"
+    ]
+  },
+  {
+    "name": "3BR 305 - Suite 3",
+    "category": "3 Bedroom Residences",
+    "summary": "Final suite in the 305 stack with extra-deep balcony seating.",
+    "price": 16900,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0042.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0042.jpg",
+      "imgs/IMG-20250930-WA0043.jpg",
+      "imgs/IMG-20250930-WA0044.jpg",
+      "imgs/IMG-20250930-WA0045.jpg"
+    ]
+  },
+  {
+    "name": "3BR Deluxe 101",
+    "category": "3 Bedroom Residences",
+    "summary": "Deluxe corner residence on level 101 with chef's kitchen and media room.",
+    "price": 20500,
+    "sleeps": 10,
+    "bedrooms": 3,
+    "image": "imgs/IMG-20250930-WA0043.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0043.jpg",
+      "imgs/IMG-20250930-WA0044.jpg",
+      "imgs/IMG-20250930-WA0045.jpg",
+      "imgs/IMG-20250930-WA0046.jpg"
+    ]
+  },
+  {
+    "name": "3BR 101 - 2Bedroom",
+    "category": "3 Bedroom Residences",
+    "summary": "Flexible two-bedroom format within the 101 block with ocean outlook.",
+    "price": 18500,
+    "sleeps": 8,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0044.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0044.jpg",
+      "imgs/IMG-20250930-WA0045.jpg",
+      "imgs/IMG-20250930-WA0046.jpg",
+      "imgs/IMG-20250930-WA0047.jpg"
+    ]
+  },
+  {
+    "name": "3BR 101 - Suite 1",
+    "category": "3 Bedroom Residences",
+    "summary": "Suite one in block 101 with designer lighting and lounge daybed.",
+    "price": 17000,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0045.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0045.jpg",
+      "imgs/IMG-20250930-WA0046.jpg",
+      "imgs/IMG-20250930-WA0047.jpg",
+      "imgs/IMG-20250930-WA0048.jpg"
+    ]
+  },
+  {
+    "name": "3BR 101 - Suite 2",
+    "category": "3 Bedroom Residences",
+    "summary": "Second suite of block 101 with statement art wall and balcony sofa.",
+    "price": 17200,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0046.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0046.jpg",
+      "imgs/IMG-20250930-WA0047.jpg",
+      "imgs/IMG-20250930-WA0048.jpg",
+      "imgs/IMG-20250930-WA0049.jpg"
+    ]
+  },
+  {
+    "name": "3BR 101 - Suite 3",
+    "category": "3 Bedroom Residences",
+    "summary": "Third suite in block 101 offering flexible guest bedding and study desk.",
+    "price": 17400,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0047.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0047.jpg",
+      "imgs/IMG-20250930-WA0048.jpg",
+      "imgs/IMG-20250930-WA0049.jpg",
+      "imgs/IMG-20250930-WA0050.jpg"
+    ]
+  },
+  {
+    "name": "3BR Deluxe 301",
+    "category": "3 Bedroom Residences",
+    "summary": "Deluxe level 301 residence with airy interiors and dual living rooms.",
+    "price": 21000,
+    "sleeps": 10,
+    "bedrooms": 3,
+    "image": "imgs/IMG-20250930-WA0048.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0048.jpg",
+      "imgs/IMG-20250930-WA0049.jpg",
+      "imgs/IMG-20250930-WA0050.jpg",
+      "imgs/IMG-20250930-WA0051.jpg"
+    ]
+  },
+  {
+    "name": "3BR 301 - 2Bedroom",
+    "category": "3 Bedroom Residences",
+    "summary": "Two-bedroom adaptation on level 301 overlooking the central courtyard.",
+    "price": 19000,
+    "sleeps": 8,
+    "bedrooms": 2,
+    "image": "imgs/IMG-20250930-WA0049.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0049.jpg",
+      "imgs/IMG-20250930-WA0050.jpg",
+      "imgs/IMG-20250930-WA0051.jpg",
+      "imgs/IMG-20250930-WA0053.jpg"
+    ]
+  },
+  {
+    "name": "3BR 301 - Suite 1",
+    "category": "3 Bedroom Residences",
+    "summary": "Suite one on level 301 with bespoke furnishings and reading nook.",
+    "price": 17200,
+    "sleeps": 2,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0050.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0050.jpg",
+      "imgs/IMG-20250930-WA0051.jpg",
+      "imgs/IMG-20250930-WA0053.jpg",
+      "imgs/IMG-20250930-WA0054.jpg"
+    ]
+  },
+  {
+    "name": "3BR 301 - Suite 2",
+    "category": "3 Bedroom Residences",
+    "summary": "Second suite in block 301 highlighting custom African art pieces.",
+    "price": 17400,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0051.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0051.jpg",
+      "imgs/IMG-20250930-WA0053.jpg",
+      "imgs/IMG-20250930-WA0054.jpg",
+      "imgs/IMG-20250930-WA0055.jpg"
+    ]
+  },
+  {
+    "name": "3BR 301 - Suite 3",
+    "category": "3 Bedroom Residences",
+    "summary": "Final suite on level 301 offering flexible sleeping arrangements for families.",
+    "price": 17600,
+    "sleeps": 4,
+    "bedrooms": 1,
+    "image": "imgs/IMG-20250930-WA0053.jpg",
+    "gallery": [
+      "imgs/IMG-20250930-WA0053.jpg",
+      "imgs/IMG-20250930-WA0054.jpg",
+      "imgs/IMG-20250930-WA0055.jpg",
+      "imgs/IMG-20250930-WA0056.jpg"
+    ]
+  }
+]
